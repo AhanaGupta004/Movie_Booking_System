@@ -21,6 +21,7 @@ A web-based **Movie Booking System** developed using **PHP, MySQL, HTML, CSS, Ja
 - Booking History
 - Submit Movie Reviews
 
+
 ###  Admin Module
 - Admin Login
 - Dashboard
