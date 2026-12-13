@@ -16,7 +16,6 @@ A web-based **Movie Booking System** developed using **PHP, MySQL, HTML, CSS, Ja
 - Interactive Seat Selection
 - Book Movie Tickets
 - Add Snacks to Booking
-- 
 - Secure Payment Page
 - Booking Confirmation
 - Booking History
