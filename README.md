@@ -4,9 +4,6 @@ A web-based **Movie Booking System** developed using **PHP, MySQL, HTML, CSS, Ja
 
 ---
 
-
-
-
 ##  Features
 
 ###  User Module
