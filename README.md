@@ -36,8 +36,6 @@ A web-based **Movie Booking System** developed using **PHP, MySQL, HTML, CSS, Ja
 
 ---
 
-
-
 ##  Technologies Used
 
 | Technology | Purpose |
